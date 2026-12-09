@@ -12,4 +12,4 @@ Tools I built for doing product work with Claude Code.
 
 | Project | What it is |
 | --- | --- |
-| [token-doom](https://github.com/guyproductmanagement-lab/token-doom) | A DOOM reskin I built from my DOOM modding, where the demons are security threats. Playable in your browser. An experiment, not a product. |
+| [token-doom](https://github.com/guyproductmanagement-lab/token-doom) | A DOOM reskin I built from my DOOM modding, where the demons are security threats. Playable in your browser. |
